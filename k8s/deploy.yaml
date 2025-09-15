@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
       - name: hello
-        image: task1-image:v1.0
+        image: task1:latest
         ports:
         - containerPort: 80
