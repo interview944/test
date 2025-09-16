@@ -13,10 +13,11 @@ spec:
   template:
     metadata:
       labels:
-        app: hello
+        app: hello-app
     spec:
       containers:
-      - name: hello
+      - name: hello-app
         image: task1:latest
+        imagePullPolicy: Never
         ports:
         - containerPort: 80
