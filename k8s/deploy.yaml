@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: hello-app
-        image: task1:latest
+        image: task2:latest
         imagePullPolicy: Never
         ports:
         - containerPort: 80
